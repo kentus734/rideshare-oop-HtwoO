@@ -3,7 +3,6 @@ from driver_account import DriverAccount
 from passenger import PassengerAccount
 
 print("=== PRACTICAL 1 TEST ===")
-print("Base class ready:", Ride.__name__)
 # Driver rejects a 10-star rating
 driver = DriverAccount("Alex Reyes", "ZRC-910")
 driver.add_rating(4.8)
