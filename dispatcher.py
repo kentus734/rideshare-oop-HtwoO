@@ -9,4 +9,3 @@ class RideDispatcher:
             self.total_revenue += fare
             ride.complete_ride()
         return self.total_revenue
-
