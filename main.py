@@ -1,11 +1,16 @@
 from base_ride import Ride
 from driver_account import DriverAccount
 from passenger import PassengerAccount
+from premium_ride import PremiumRide
+from standard_ride import StandardRide
+from dispatcher import RideDispatcher
 
-print("=== PRACTICAL 1 TEST ===")
+
+
+print("\n=== PRACTICAL 1 TEST ===\n")
 
 # Driver rejects a 10-star rating
-driver = DriverAccount("Alex Reyes", "ZRC-910")
+driver = DriverAccount("Kent Ruiz", "ZRC-679")
 driver.add_rating(4.8)
 print("Driver after valid rating:", driver.get_rating_info())
 
@@ -30,8 +35,15 @@ except ValueError as e:
 # Valid top-up and payment
 passenger.top_up_wallet(200.0)
 passenger.pay_for_ride(75.0)
-print("Passenger balance left:", passenger.check_balance())
 
+print("\n=== PRACTICAL TEST 2 ===\n")
 
+friday_night_queue = [
+    StandardRide(4.0),
+    PremiumRide(8.5),
+    StandardRide(6.0),
+]
 
+dispatcher = RideDispatcher()
+dispatcher.process_ride_queue(friday_night_queue)
 

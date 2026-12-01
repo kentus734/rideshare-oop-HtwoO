@@ -18,7 +18,9 @@ class PremiumRide(Ride):
         print(f"Complementary snacks provided.")
         print(f"===================")
 
+'''
 h = PremiumRide(5.0)
 h.calculate_fare()
 h.start_ride()
 h.complete_ride()
+'''
